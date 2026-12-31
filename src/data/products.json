@@ -1,0 +1,1240 @@
+{
+ "rob-run-external-cheat": {
+  "slug": "rob-run-external-cheat",
+  "title": "ROB RUN External",
+  "status": "Undetected",
+  "heroImage": "/images/products/rob-run-external-cheat-hero.jpg",
+  "videoId": "8pGXhZt9fDc",
+  "hasVideo": true,
+  "plans": [
+   {
+    "id": "41",
+    "label": "1 day",
+    "price": "$4.99",
+    "priceNum": 4.99,
+    "note": "",
+    "sub": "Try it today!",
+    "noted": false,
+    "checked": true
+   },
+   {
+    "id": "42",
+    "label": "3 day",
+    "price": "$9.99",
+    "priceNum": 9.99,
+    "note": "Most Popular",
+    "sub": "$3.33 per day",
+    "noted": true,
+    "checked": false
+   },
+   {
+    "id": "43",
+    "label": "1 week",
+    "price": "$17.99",
+    "priceNum": 17.99,
+    "note": "",
+    "sub": "$2.57 per day",
+    "noted": false,
+    "checked": false
+   },
+   {
+    "id": "44",
+    "label": "1 month",
+    "price": "$34.99",
+    "priceNum": 34.99,
+    "note": "",
+    "sub": "$1.17 per day",
+    "noted": false,
+    "checked": false
+   },
+   {
+    "id": "45",
+    "label": "Lifetime",
+    "price": "$119.99",
+    "priceNum": 119.99,
+    "note": "Best Value",
+    "sub": "One payment, every future update",
+    "noted": true,
+    "checked": false
+   }
+  ],
+  "shots": [
+   {
+    "src": "/images/products/rob-run-external-cheat-shot-1.jpg",
+    "full": "/images/products/rob-run-external-cheat-shot-1.jpg",
+    "alt": "ROB RUN External screenshot 1"
+   },
+   {
+    "src": "/images/products/rob-run-external-cheat-shot-2.jpg",
+    "full": "/images/products/rob-run-external-cheat-shot-2.jpg",
+    "alt": "ROB RUN External screenshot 2"
+   },
+   {
+    "src": "/images/products/rob-run-external-cheat-shot-3.jpg",
+    "full": "/images/products/rob-run-external-cheat-shot-3.jpg",
+    "alt": "ROB RUN External screenshot 3"
+   },
+   {
+    "src": "/images/products/rob-run-external-cheat-shot-4.jpg",
+    "full": "/images/products/rob-run-external-cheat-shot-4.jpg",
+    "alt": "ROB RUN External screenshot 4"
+   },
+   {
+    "src": "/images/products/rob-run-external-cheat-shot-5.jpg",
+    "full": "/images/products/rob-run-external-cheat-shot-5.jpg",
+    "alt": "ROB RUN External screenshot 5"
+   }
+  ],
+  "tech": [
+   {
+    "title": "Supported Systems",
+    "text": "Windows 10/11 and Intel/AMD",
+    "icon": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M8 20h8M12 16v4\"/>"
+   },
+   {
+    "title": "No Special Requirements",
+    "text": "No USB, BIOS or Windows features required",
+    "icon": "<path d=\"m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6z\"/><path d=\"m8 12 3 3 5-6\"/>"
+   },
+   {
+    "title": "Streamproof",
+    "text": "Cheat hidden from game capture",
+    "icon": "<path d=\"M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>"
+   }
+  ],
+  "features": {
+   "heading": null,
+   "headingMain": "Powerful Features. Complete Control.",
+   "headingSub": "Everything you need to dominate Rob Run.",
+   "eyebrow": "Included with your access",
+   "groupsCount": "16",
+   "featuresTotal": "212",
+   "groups": [
+    {
+     "title": "Aimbot & Targeting",
+     "kicker": "COMBAT",
+     "num": "01",
+     "desc": "Configure normal or silent aim with prediction, customizable targeting, humanization, and aiming visuals.",
+     "items": [
+      {
+       "text": "Normal Aimbot",
+       "extra": false
+      },
+      {
+       "text": "Silent Aim",
+       "extra": false
+      },
+      {
+       "text": "Adjustable Silent Aim Hitchance",
+       "extra": false
+      },
+      {
+       "text": "Movement Prediction",
+       "extra": false
+      },
+      {
+       "text": "Auto Shoot with Silent Aim and Visibility Check",
+       "extra": false
+      },
+      {
+       "text": "Custom Aim Keybind",
+       "extra": false
+      },
+      {
+       "text": "Player Role and Team Filters",
+       "extra": false
+      },
+      {
+       "text": "Aim Bone Selection",
+       "extra": false
+      },
+      {
+       "text": "Visibility Check",
+       "extra": false
+      },
+      {
+       "text": "Ignore Knocked Players",
+       "extra": false
+      },
+      {
+       "text": "Keep Target",
+       "extra": false
+      },
+      {
+       "text": "Aimbot Smoothing",
+       "extra": false
+      },
+      {
+       "text": "Aimbot Humanization",
+       "extra": false
+      },
+      {
+       "text": "Aimbot Deadzone",
+       "extra": false
+      },
+      {
+       "text": "Adjustable Aim Radius",
+       "extra": false
+      },
+      {
+       "text": "Maximum Aim Distance",
+       "extra": false
+      },
+      {
+       "text": "Customizable FOV Circle",
+       "extra": false
+      },
+      {
+       "text": "Dynamic FOV Circle",
+       "extra": false
+      },
+      {
+       "text": "Customizable Target Line",
+       "extra": false
+      },
+      {
+       "text": "Target Line Only While Active",
+       "extra": false
+      }
+     ],
+     "cols": true,
+     "hero": true,
+     "more": "",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5M12 8h.01\"/>"
+    },
+    {
+     "title": "Detailed Player Visuals",
+     "kicker": "PLAYER ESP",
+     "num": "02",
+     "desc": "Display player information with separate settings for every role, visibility-based colors, and useful status indicators.",
+     "items": [
+      {
+       "text": "Skeleton ESP",
+       "extra": false
+      },
+      {
+       "text": "Box ESP",
+       "extra": false
+      },
+      {
+       "text": "Player Names",
+       "extra": false
+      },
+      {
+       "text": "Distance ESP",
+       "extra": false
+      },
+      {
+       "text": "Clan Tags",
+       "extra": true
+      },
+      {
+       "text": "Held Item ESP",
+       "extra": true
+      },
+      {
+       "text": "Held Item Rarity Colors",
+       "extra": true
+      },
+      {
+       "text": "Reloading Indicator",
+       "extra": true
+      },
+      {
+       "text": "In-Vehicle Indicator",
+       "extra": true
+      },
+      {
+       "text": "Armor Indicator",
+       "extra": true
+      },
+      {
+       "text": "Crouching Indicator",
+       "extra": true
+      },
+      {
+       "text": "Sprinting Indicator",
+       "extra": true
+      },
+      {
+       "text": "Knocked Player Indicator",
+       "extra": true
+      },
+      {
+       "text": "Visibility Check",
+       "extra": true
+      },
+      {
+       "text": "Separate Visible and Hidden Colors",
+       "extra": true
+      },
+      {
+       "text": "Custom Team Color",
+       "extra": true
+      },
+      {
+       "text": "Adjustable Render Distance",
+       "extra": true
+      },
+      {
+       "text": "Individual Settings for All Seven Player Roles",
+       "extra": true
+      }
+     ],
+     "cols": false,
+     "hero": false,
+     "more": "+14 more",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5M12 8h.01\"/>"
+    },
+    {
+     "title": "Loot & Item Visuals",
+     "kicker": "LOOT ESP",
+     "num": "03",
+     "desc": "Find items using detailed labels, value information, and customizable category or rarity filters.",
+     "items": [
+      {
+       "text": "Loot Names",
+       "extra": false
+      },
+      {
+       "text": "Loot Distance",
+       "extra": false
+      },
+      {
+       "text": "Loot Value Display",
+       "extra": false
+      },
+      {
+       "text": "Minimum Loot Value Filter",
+       "extra": false
+      },
+      {
+       "text": "Category-Based Filtering",
+       "extra": true
+      },
+      {
+       "text": "Rarity-Based Filtering",
+       "extra": true
+      },
+      {
+       "text": "Custom Category and Rarity Colors",
+       "extra": true
+      },
+      {
+       "text": "Weapon Filters",
+       "extra": true
+      },
+      {
+       "text": "Ammo Filters",
+       "extra": true
+      },
+      {
+       "text": "Armor and Equipment Filters",
+       "extra": true
+      },
+      {
+       "text": "Medicine and Grenade Filters",
+       "extra": true
+      },
+      {
+       "text": "Key and Tool Filters",
+       "extra": true
+      },
+      {
+       "text": "Cash and Valuables Filters",
+       "extra": true
+      },
+      {
+       "text": "Other Item Filter",
+       "extra": true
+      },
+      {
+       "text": "Adjustable Render Distance",
+       "extra": true
+      }
+     ],
+     "cols": false,
+     "hero": false,
+     "more": "+11 more",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5M12 8h.01\"/>"
+    },
+    {
+     "title": "World Objects & Hidden Players",
+     "kicker": "WORLD ESP",
+     "num": "04",
+     "desc": "Locate useful world objects and mark suspected hiding places with the missing player's identity and time last seen.",
+     "items": [
+      {
+       "text": "Cargo ESP",
+       "extra": false
+      },
+      {
+       "text": "Cargo Value Display",
+       "extra": false
+      },
+      {
+       "text": "Container ESP",
+       "extra": false
+      },
+      {
+       "text": "ATM ESP",
+       "extra": false
+      },
+      {
+       "text": "Door ESP",
+       "extra": true
+      },
+      {
+       "text": "Cash ESP",
+       "extra": true
+      },
+      {
+       "text": "Cash Names and Values",
+       "extra": true
+      },
+      {
+       "text": "Hide Spot ESP",
+       "extra": true
+      },
+      {
+       "text": "Possible Hidden Player Markers",
+       "extra": true
+      },
+      {
+       "text": "Hidden Player Name and Role",
+       "extra": true
+      },
+      {
+       "text": "Time Since Last Seen",
+       "extra": true
+      },
+      {
+       "text": "Distance Display",
+       "extra": true
+      },
+      {
+       "text": "Custom Object Colors",
+       "extra": true
+      },
+      {
+       "text": "Separate Render Distance Limits",
+       "extra": true
+      }
+     ],
+     "cols": false,
+     "hero": false,
+     "more": "+10 more",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5M12 8h.01\"/>"
+    },
+    {
+     "title": "Character & Weapon Skin Changer",
+     "kicker": "SKIN CHANGER",
+     "num": "05",
+     "desc": "Customize your character and weapons through searchable cosmetic catalogs with image previews and saved selections.",
+     "items": [
+      {
+       "text": "Weapon Skin Selection",
+       "extra": false
+      },
+      {
+       "text": "Separate Skin Selections per Weapon Family",
+       "extra": false
+      },
+      {
+       "text": "Outfit Selection",
+       "extra": false
+      },
+      {
+       "text": "Hair Styles",
+       "extra": false
+      },
+      {
+       "text": "Head Selection",
+       "extra": true
+      },
+      {
+       "text": "Beard Styles",
+       "extra": true
+      },
+      {
+       "text": "Face Marks",
+       "extra": true
+      },
+      {
+       "text": "Bag Selection",
+       "extra": true
+      },
+      {
+       "text": "Mask Selection",
+       "extra": true
+      },
+      {
+       "text": "Keychain Selection",
+       "extra": true
+      },
+      {
+       "text": "Makeup Selection",
+       "extra": true
+      },
+      {
+       "text": "Hair Colors and Highlights",
+       "extra": true
+      },
+      {
+       "text": "Eyebrow Colors",
+       "extra": true
+      },
+      {
+       "text": "Beard Colors and Highlights",
+       "extra": true
+      },
+      {
+       "text": "Skin Color",
+       "extra": true
+      },
+      {
+       "text": "Eye Color",
+       "extra": true
+      },
+      {
+       "text": "Eye and Lip Makeup Colors",
+       "extra": true
+      },
+      {
+       "text": "Searchable Cosmetic Catalog",
+       "extra": true
+      },
+      {
+       "text": "Cosmetic Preview Images",
+       "extra": true
+      },
+      {
+       "text": "Rarity Indicators",
+       "extra": true
+      },
+      {
+       "text": "Restore Original Appearance per Category",
+       "extra": true
+      },
+      {
+       "text": "Restore Original Weapon Appearance",
+       "extra": true
+      },
+      {
+       "text": "Character and Weapon Selections Saved in Configs",
+       "extra": true
+      }
+     ],
+     "cols": false,
+     "hero": false,
+     "more": "+19 more",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5M12 8h.01\"/>"
+    },
+    {
+     "title": "Movement & Utilities",
+     "kicker": "MISC",
+     "num": "06",
+     "desc": "Customize movement and camera controls, reveal loot instantly, and display item values directly in your inventory.",
+     "items": [
+      {
+       "text": "Instant Loot Search",
+       "extra": false
+      },
+      {
+       "text": "Inventory Item Value Display",
+       "extra": false
+      },
+      {
+       "text": "Custom Inventory Value Text Color",
+       "extra": false
+      },
+      {
+       "text": "No Flash",
+       "extra": false
+      },
+      {
+       "text": "Omni Sprint",
+       "extra": true
+      },
+      {
+       "text": "Auto Sprint",
+       "extra": true
+      },
+      {
+       "text": "FOV Changer",
+       "extra": true
+      },
+      {
+       "text": "Adjustable Field of View",
+       "extra": true
+      },
+      {
+       "text": "Zoom",
+       "extra": true
+      },
+      {
+       "text": "Custom Zoom Keybind",
+       "extra": true
+      },
+      {
+       "text": "Adjustable Zoom FOV",
+       "extra": true
+      },
+      {
+       "text": "Freecam",
+       "extra": true
+      },
+      {
+       "text": "Custom Freecam Keybind",
+       "extra": true
+      },
+      {
+       "text": "Adjustable Freecam Speed",
+       "extra": true
+      },
+      {
+       "text": "Battle Mode",
+       "extra": true
+      },
+      {
+       "text": "Custom Battle Mode Keybind",
+       "extra": true
+      }
+     ],
+     "cols": false,
+     "hero": false,
+     "more": "+12 more",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5M12 8h.01\"/>"
+    },
+    {
+     "title": "Lobby & Friends",
+     "kicker": "LOBBY",
+     "num": "07",
+     "desc": "Browse the lobby, track last-seen locations, manage saved friends, and keep player information visible in a movable widget.",
+     "items": [
+      {
+       "text": "Lobby Player List",
+       "extra": false
+      },
+      {
+       "text": "Player Names and Clan Tags",
+       "extra": false
+      },
+      {
+       "text": "Player Roles",
+       "extra": false
+      },
+      {
+       "text": "Last-Seen Locations",
+       "extra": false
+      },
+      {
+       "text": "Search by Player, Clan, or Location",
+       "extra": true
+      },
+      {
+       "text": "Add and Remove Friends",
+       "extra": true
+      },
+      {
+       "text": "Persistent Friends List",
+       "extra": true
+      },
+      {
+       "text": "Online and Offline Friend Display",
+       "extra": true
+      },
+      {
+       "text": "Friend Highlighting",
+       "extra": true
+      },
+      {
+       "text": "Player and Friend Counts",
+       "extra": true
+      },
+      {
+       "text": "Movable Lobby Viewer Widget",
+       "extra": true
+      },
+      {
+       "text": "Custom Lobby Widget Font",
+       "extra": true
+      }
+     ],
+     "cols": false,
+     "hero": false,
+     "more": "+8 more",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5M12 8h.01\"/>"
+    },
+    {
+     "title": "Player & Vehicle Radar",
+     "kicker": "RADAR",
+     "num": "08",
+     "desc": "Track players and vehicles on a standalone radar, the game map, or the minimap with individual filters and colors.",
+     "items": [
+      {
+       "text": "Standalone Radar",
+       "extra": false
+      },
+      {
+       "text": "Map Radar",
+       "extra": false
+      },
+      {
+       "text": "Minimap Radar",
+       "extra": false
+      },
+      {
+       "text": "Combined Map and Minimap Mode",
+       "extra": false
+      },
+      {
+       "text": "Adjustable Minimap Scale",
+       "extra": true
+      },
+      {
+       "text": "Player Role Filters",
+       "extra": true
+      },
+      {
+       "text": "Individual Role Colors",
+       "extra": true
+      },
+      {
+       "text": "Vehicle Type Filters",
+       "extra": true
+      },
+      {
+       "text": "Individual Vehicle Colors",
+       "extra": true
+      },
+      {
+       "text": "Car, Police Car, Van, and Helicopter Tracking",
+       "extra": true
+      },
+      {
+       "text": "Show Teammates",
+       "extra": true
+      },
+      {
+       "text": "Player Names on Minimap",
+       "extra": true
+      },
+      {
+       "text": "Player Names on Map Hover",
+       "extra": true
+      },
+      {
+       "text": "Distance Visualizer",
+       "extra": true
+      },
+      {
+       "text": "Orientation Lock",
+       "extra": true
+      },
+      {
+       "text": "Adjustable Radar Range",
+       "extra": true
+      },
+      {
+       "text": "Adjustable Radar Size",
+       "extra": true
+      },
+      {
+       "text": "Adjustable Indicator Size",
+       "extra": true
+      },
+      {
+       "text": "Custom Background Color",
+       "extra": true
+      },
+      {
+       "text": "Adjustable Background Transparency",
+       "extra": true
+      }
+     ],
+     "cols": false,
+     "hero": false,
+     "more": "+16 more",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5M12 8h.01\"/>"
+    },
+    {
+     "title": "Bodybags & Despawn Timers",
+     "kicker": "BODYBAG ESP",
+     "num": "09",
+     "desc": "Locate bodybags and see how much time remains before they disappear.",
+     "items": [
+      {
+       "text": "Bodybag ESP",
+       "extra": false
+      },
+      {
+       "text": "Bodybag Names",
+       "extra": false
+      },
+      {
+       "text": "Bodybag Distance",
+       "extra": false
+      },
+      {
+       "text": "Despawn Countdown",
+       "extra": false
+      },
+      {
+       "text": "Custom Bodybag Color",
+       "extra": true
+      },
+      {
+       "text": "Adjustable Render Distance",
+       "extra": true
+      }
+     ],
+     "cols": false,
+     "hero": false,
+     "more": "+2 more",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5M12 8h.01\"/>"
+    },
+    {
+     "title": "Player & Local Chams",
+     "kicker": "CHAMS",
+     "num": "10",
+     "desc": "Apply null-material chams to other players or your own character with independent controls for each.",
+     "items": [
+      {
+       "text": "Player Null Chams",
+       "extra": false
+      },
+      {
+       "text": "Local Player Null Chams",
+       "extra": false
+      },
+      {
+       "text": "Independent Player and Local Toggles",
+       "extra": false
+      }
+     ],
+     "cols": false,
+     "hero": false,
+     "more": "",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5M12 8h.01\"/>"
+    },
+    {
+     "title": "Bases & Buildings",
+     "kicker": "BASE ESP",
+     "num": "11",
+     "desc": "View nearby bases with ownership details, resource summaries, building information, and defensive systems.",
+     "items": [
+      {
+       "text": "Base Overview ESP",
+       "extra": false
+      },
+      {
+       "text": "Base Owner Display",
+       "extra": false
+      },
+      {
+       "text": "Base Clan Display",
+       "extra": false
+      },
+      {
+       "text": "Base Cash Display",
+       "extra": false
+      },
+      {
+       "text": "Base Status and Timers",
+       "extra": true
+      },
+      {
+       "text": "Storage Summary",
+       "extra": true
+      },
+      {
+       "text": "Cargo Summary",
+       "extra": true
+      },
+      {
+       "text": "Workbench Summary",
+       "extra": true
+      },
+      {
+       "text": "Defense Summary",
+       "extra": true
+      },
+      {
+       "text": "Base Module Information",
+       "extra": true
+      },
+      {
+       "text": "Building ESP",
+       "extra": true
+      },
+      {
+       "text": "Storage ESP with Contents",
+       "extra": true
+      },
+      {
+       "text": "Base Cargo ESP with Contents",
+       "extra": true
+      },
+      {
+       "text": "Defense ESP with Status and Timers",
+       "extra": true
+      },
+      {
+       "text": "Garage ESP with Contents",
+       "extra": true
+      },
+      {
+       "text": "Names and Distances",
+       "extra": true
+      },
+      {
+       "text": "Separate Category Colors",
+       "extra": true
+      },
+      {
+       "text": "Separate Render Distance Limits",
+       "extra": true
+      }
+     ],
+     "cols": false,
+     "hero": false,
+     "more": "+14 more",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5M12 8h.01\"/>"
+    },
+    {
+     "title": "Workbenches & Production",
+     "kicker": "WORKBENCH ESP",
+     "num": "12",
+     "desc": "Monitor workbenches and production systems with individual filters, contents, status information, and timers.",
+     "items": [
+      {
+       "text": "Laundering Desk ESP",
+       "extra": false
+      },
+      {
+       "text": "Cargo Opening Workbench ESP",
+       "extra": false
+      },
+      {
+       "text": "Cargo Exchange Workbench ESP",
+       "extra": false
+      },
+      {
+       "text": "Production Workbench ESP",
+       "extra": false
+      },
+      {
+       "text": "Grow Table ESP",
+       "extra": true
+      },
+      {
+       "text": "Crypto Farm ESP",
+       "extra": true
+      },
+      {
+       "text": "Workbench Names",
+       "extra": true
+      },
+      {
+       "text": "Workbench Status",
+       "extra": true
+      },
+      {
+       "text": "Workbench Contents",
+       "extra": true
+      },
+      {
+       "text": "Workbench Timers",
+       "extra": true
+      },
+      {
+       "text": "Individual Workbench Type Filters",
+       "extra": true
+      },
+      {
+       "text": "Individual Workbench Colors",
+       "extra": true
+      },
+      {
+       "text": "Distance Display",
+       "extra": true
+      },
+      {
+       "text": "Adjustable Render Distance",
+       "extra": true
+      }
+     ],
+     "cols": false,
+     "hero": false,
+     "more": "+10 more",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5M12 8h.01\"/>"
+    },
+    {
+     "title": "Vehicle Tracking",
+     "kicker": "VEHICLE ESP",
+     "num": "13",
+     "desc": "Locate vehicles with ownership information and separate filters and colors for each vehicle type.",
+     "items": [
+      {
+       "text": "Car ESP",
+       "extra": false
+      },
+      {
+       "text": "Police Car ESP",
+       "extra": false
+      },
+      {
+       "text": "Van ESP",
+       "extra": false
+      },
+      {
+       "text": "Helicopter ESP",
+       "extra": false
+      },
+      {
+       "text": "Vehicle Names",
+       "extra": true
+      },
+      {
+       "text": "Vehicle Distance",
+       "extra": true
+      },
+      {
+       "text": "Vehicle Ownership",
+       "extra": true
+      },
+      {
+       "text": "Individual Vehicle Type Filters",
+       "extra": true
+      },
+      {
+       "text": "Individual Vehicle Colors",
+       "extra": true
+      },
+      {
+       "text": "Adjustable Render Distance",
+       "extra": true
+      }
+     ],
+     "cols": false,
+     "hero": false,
+     "more": "+6 more",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5M12 8h.01\"/>"
+    },
+    {
+     "title": "Cameras & Alarms",
+     "kicker": "SECURITY ESP",
+     "num": "14",
+     "desc": "Locate surveillance equipment and alarms with filters for hacked or disabled devices.",
+     "items": [
+      {
+       "text": "Camera ESP",
+       "extra": false
+      },
+      {
+       "text": "Alarm ESP",
+       "extra": false
+      },
+      {
+       "text": "Hacked Camera Filter",
+       "extra": false
+      },
+      {
+       "text": "Disabled Camera Filter",
+       "extra": false
+      },
+      {
+       "text": "Hacked Alarm Filter",
+       "extra": true
+      },
+      {
+       "text": "Camera and Alarm Distances",
+       "extra": true
+      },
+      {
+       "text": "Separate Camera and Alarm Colors",
+       "extra": true
+      },
+      {
+       "text": "Separate Render Distance Limits",
+       "extra": true
+      }
+     ],
+     "cols": false,
+     "hero": false,
+     "more": "+4 more",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5M12 8h.01\"/>"
+    },
+    {
+     "title": "Off-Screen Player Indicators",
+     "kicker": "DIRECTIONAL VISUALS",
+     "num": "15",
+     "desc": "Locate players outside your view with directional arrows, role filters, and adjustable size and positioning.",
+     "items": [
+      {
+       "text": "Off-Screen Player Arrows",
+       "extra": false
+      },
+      {
+       "text": "Player Role Filters",
+       "extra": false
+      },
+      {
+       "text": "Role-Based Colors",
+       "extra": false
+      },
+      {
+       "text": "Adjustable Arrow Size",
+       "extra": false
+      },
+      {
+       "text": "Adjustable Arrow Radius",
+       "extra": true
+      }
+     ],
+     "cols": false,
+     "hero": false,
+     "more": "+1 more",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5M12 8h.01\"/>"
+    },
+    {
+     "title": "Settings & Configs",
+     "kicker": "CUSTOMIZATION",
+     "num": "16",
+     "desc": "Personalize your menu and visual text, save multiple configurations, and share settings through the clipboard.",
+     "items": [
+      {
+       "text": "Three Config Slots: Legit, Rage, Other",
+       "extra": false
+      },
+      {
+       "text": "Config File Saving and Loading",
+       "extra": false
+      },
+      {
+       "text": "Clipboard Config Export",
+       "extra": false
+      },
+      {
+       "text": "Clipboard Config Import",
+       "extra": false
+      },
+      {
+       "text": "Custom Menu Accent Color",
+       "extra": true
+      },
+      {
+       "text": "Custom Menu Keybind",
+       "extra": true
+      },
+      {
+       "text": "Separate Top, Bottom, and General ESP Fonts",
+       "extra": true
+      },
+      {
+       "text": "Outline Text Effect",
+       "extra": true
+      },
+      {
+       "text": "Drop Shadow Text Effect",
+       "extra": true
+      },
+      {
+       "text": "Movable and Resizable Menu",
+       "extra": true
+      }
+     ],
+     "cols": false,
+     "hero": false,
+     "more": "+6 more",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5M12 8h.01\"/>"
+    }
+   ]
+  },
+  "reviews": {
+   "avg": "4.8",
+   "total": "343",
+   "totalText": "343 reviews",
+   "items": [
+    {
+     "stars": 5,
+     "product": "ROB RUN External 1 Week",
+     "text": "I have already bought a week key twice and i took a brekk from RobRunCheats and used another cheat, i think imma buy RobRunCheats again. +200hours on robrun and i havent gotten a single bad or a warning.",
+     "author": "wwyhryry",
+     "date": "12/17/2026",
+     "when": ""
+    },
+    {
+     "stars": 5,
+     "product": "ROB RUN External 1 Week",
+     "text": "WWWWWWWWWW",
+     "author": "mny",
+     "date": "11/19/2026",
+     "when": ""
+    },
+    {
+     "stars": 5,
+     "product": "ROB RUN External 1 Month",
+     "text": "THE BEST CHEAT",
+     "author": "minntyy",
+     "date": "11/15/2026",
+     "when": ""
+    },
+    {
+     "stars": 3,
+     "product": "ROB RUN External 1 Week",
+     "text": "Was nice while it lasted, got banned after a week.",
+     "author": "D3rPumb4",
+     "date": "12/18/2026",
+     "when": ""
+    },
+    {
+     "stars": 1,
+     "product": "ROB RUN External 1 Day",
+     "text": "does not work at all",
+     "author": "green",
+     "date": "11/29/2026",
+     "when": ""
+    },
+    {
+     "stars": 5,
+     "product": "ROB RUN External 3 Day",
+     "text": "very fast support",
+     "author": "dalbajkobas",
+     "date": "11/14/2026",
+     "when": ""
+    },
+    {
+     "stars": 5,
+     "product": "ROB RUN External 1 Day",
+     "text": "c36d79ef00-2a32435046-RobRunEXT",
+     "author": "ffrancesco3456",
+     "date": "12/22/2026",
+     "when": ""
+    },
+    {
+     "stars": 5,
+     "product": "ROB RUN External 1 Day",
+     "text": "never have done this before but its bad ass and fun, if ya cant beat them join them and thats why we are all here",
+     "author": "Wings",
+     "date": "12/21/2026",
+     "when": ""
+    },
+    {
+     "stars": 5,
+     "product": "ROB RUN External 3 Day",
+     "text": "W Cheat The best external now No ban with 150h+ game play with legit config and destroy everyone in lobby",
+     "author": "ImBou",
+     "date": "12/20/2026",
+     "when": ""
+    }
+   ],
+   "note": "Showing the 9 most helpful of 343 reviews."
+  },
+  "related": [],
+  "ctaTitle": "Get ROB RUN External today.",
+  "ctaText": "Choose your plan and you are set up in minutes.",
+  "cardImage": "/images/products/rob-run-external.jpg"
+ }
+}

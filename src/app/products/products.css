@@ -1,0 +1,68 @@
+/* Catalogue filter pills (injected by the reference site's store script). */
+.theme-product-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 26px;
+}
+
+.theme-product-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  height: 38px;
+  padding: 0 8px 0 16px;
+  border: 1px solid #ffffff14;
+  border-radius: 999px;
+  background: #15151e;
+  color: #a3a3b0;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.theme-product-filter-btn:hover {
+  border-color: #5c95f666;
+  color: #fff;
+}
+
+.theme-product-filter-btn b {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 7px;
+  border-radius: 999px;
+  background: #ffffff0f;
+  font-size: 11.5px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: #c5ccd5;
+}
+
+.theme-product-filter-btn.is-active {
+  border-color: #5c95f680;
+  background: linear-gradient(120deg, #5c95f62e, #5c95f614);
+  color: #fff;
+}
+
+.theme-product-filter-btn.is-active b {
+  background: #5c95f6;
+  color: #fff;
+}
+
+@media (max-width: 640px) {
+  .theme-product-filter {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+  .theme-product-filter::-webkit-scrollbar {
+    display: none;
+  }
+  .theme-product-filter-btn {
+    flex-shrink: 0;
+  }
+}

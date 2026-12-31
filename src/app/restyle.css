@@ -1,0 +1,859 @@
+/* ------------------------------------------------------------------
+   ROBRUN // SIGNAL — full re-skin.
+   Loaded after theme.css. New look: sharp geometry, condensed
+   uppercase headings, mono labels, flat panels, solid header.
+   Blue stays the brand color.
+------------------------------------------------------------------- */
+
+:root {
+  --bg: #080a0d;
+  --panel: #0e1217;
+  --raised: #141a21;
+  --text: #eef2f5;
+  --muted: #8b97a3;
+  --accent: #5c95f6;
+  --line: #1c2530;
+  --radius: 4px;
+}
+
+body {
+  background: #080a0d;
+}
+
+::selection {
+  background: #5c95f6;
+  color: #080a0d;
+}
+
+/* ---------- Type ---------- */
+h1,
+h2,
+.theme-hero-title,
+.page-heading h1,
+.section-head h2,
+.section h2,
+.theme-cta-inner h2,
+.theme-loadout h3,
+.theme-voices-avg,
+.theme-stats .number,
+.theme-speed-number,
+.theme-community h2 {
+  font-family: "Barlow Condensed", var(--font) !important;
+  text-transform: uppercase;
+  letter-spacing: 0.01em !important;
+  font-weight: 700 !important;
+}
+
+h3 {
+  letter-spacing: 0;
+}
+
+.theme-hero-title {
+  font-size: clamp(54px, 7.6vw, 108px) !important;
+  line-height: 0.92 !important;
+  text-wrap: balance;
+}
+
+.page-heading h1 {
+  font-size: clamp(42px, 5.4vw, 72px) !important;
+  line-height: 0.95 !important;
+}
+
+.section-head h2,
+.section h2 {
+  font-size: clamp(32px, 3.6vw, 54px) !important;
+  line-height: 1 !important;
+}
+
+.theme-hero-title .t-gradient,
+.page-heading h1 .t-gradient,
+.t-gradient {
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: currentColor !important;
+  color: #5c95f6 !important;
+  animation: none !important;
+}
+
+.theme-hero-text,
+.page-heading p {
+  color: var(--muted);
+}
+
+.geist-mono,
+.eyebrow,
+.theme-foot-col p,
+.theme-tile-eyebrow,
+.theme-why-meta {
+  font-family: "Geist Mono", ui-monospace, monospace;
+}
+
+.eyebrow {
+  border-radius: 3px;
+  background: #0e1622;
+  border: 1px solid #1f2d40;
+  box-shadow: none;
+  color: #a9c6ff;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 6px 10px;
+}
+
+.eyebrow::before {
+  display: none;
+}
+
+/* ---------- Header ---------- */
+.theme-header-bar {
+  background: #080a0d;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-bottom: 1px solid #1c2530;
+}
+
+.theme-header .nav {
+  height: 72px;
+}
+
+.brand {
+  font-family: "Barlow Condensed", var(--font);
+  text-transform: uppercase;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  gap: 0.5em;
+}
+
+.theme-header .nav .brand img {
+  border-radius: 3px;
+}
+
+.navlinks {
+  gap: 2px;
+}
+
+.navlinks a {
+  padding: 9px 13px !important;
+  border-radius: 3px;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #8b97a3;
+}
+
+.navlinks a:hover {
+  color: #fff;
+  background: #111923;
+}
+
+.navlinks a.active {
+  color: #080a0d !important;
+  background: #5c95f6 !important;
+}
+
+.theme-product-filter-btn {
+  border-radius: 3px !important;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.theme-pick-button {
+  border-radius: 3px !important;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.theme-pick-tag,
+.theme-pick-label {
+  border-radius: 3px !important;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.theme-status-tabs button,
+.theme-status-tabs a,
+.review-summary {
+  border-radius: 3px !important;
+  box-shadow: none !important;
+}
+
+.review-summary {
+  border-color: #1c2530 !important;
+  background: #0e1217 !important;
+}
+
+.dc-blog-hub .dc-blog-hub__button {
+  border-radius: 3px !important;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.navlinks a.active::after {
+  display: none;
+}
+
+.navlinks .theme-nav-icon,
+.navlinks .theme-nav-caret {
+  display: none;
+}
+
+.navlinks .theme-nav-sub {
+  padding: 10px 14px !important;
+}
+
+.theme-nav-dropdown {
+  border-radius: 4px;
+  border: 1px solid #1c2530;
+  background: #0b0f14;
+}
+
+.online-pill {
+  border-radius: 3px;
+  border: 1px solid #1c2530;
+  background: #0b0f14;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  border-radius: 3px;
+  background: #5c95f6;
+  border: 1px solid #5c95f6;
+  box-shadow: none !important;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  min-height: 46px;
+  padding: 12px 20px;
+}
+
+.btn:hover {
+  background: #79a9ff;
+  border-color: #79a9ff;
+  filter: none;
+  transform: none;
+}
+
+.btn.secondary {
+  background: transparent;
+  border-color: #2a3644;
+  color: #eef2f5;
+}
+
+.btn.secondary:hover {
+  background: #111923;
+  border-color: #5c95f6;
+}
+
+.btn.small {
+  border-radius: 3px;
+  min-height: 38px;
+  padding: 9px 15px;
+  font-size: 11.5px;
+}
+
+.btn.light {
+  background: #eef2f5;
+  border-color: #eef2f5;
+  color: #080a0d;
+}
+
+.btn.light:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+}
+
+.icon-btn {
+  color: #b8c2cc;
+}
+
+.icon-btn:hover {
+  color: #fff;
+  background: #111923;
+  border-radius: 3px;
+}
+
+.text-link {
+  color: #7aa9fb;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ---------- Surfaces ---------- */
+.panel,
+.theme-tile,
+.empty-state,
+.theme-pick,
+.game-card,
+.guide-card,
+.theme-loadout,
+.theme-speed,
+.theme-quote,
+.theme-reviews-summary,
+.dx-card,
+.dc-blog-hub a.dc-blog-hub__card,
+.theme-status-board,
+.theme-status-row,
+.plan-card,
+.info-tile,
+.edition-panel,
+.vrEmbed__item {
+  background: #0e1217 !important;
+  border: 1px solid #1c2530 !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+
+.theme-tile:hover,
+.theme-pick:hover,
+.plan-card:hover,
+.game-card:hover {
+  border-color: #2c3a4a !important;
+}
+
+.plan-card.is-selected,
+.edition-tab.active {
+  border-color: #5c95f6 !important;
+  background: #0f1826 !important;
+}
+
+.theme-tile-icon,
+.plan-check,
+.theme-account-avatar {
+  background: #0e1a2c;
+  border: 1px solid #1e3350;
+  color: #7aa9fb;
+  border-radius: 4px;
+}
+
+.theme-mock {
+  background: #0a0e13;
+  border: 1px solid #1c2530;
+  border-radius: 4px;
+}
+
+.theme-mock-bar {
+  background: #0d131a;
+  border-bottom: 1px solid #1c2530;
+}
+
+.theme-mock-item,
+.theme-mock-key {
+  background: #0e1217;
+  border: 1px solid #1c2530;
+  border-radius: 4px;
+}
+
+.theme-mock-foot {
+  border-top: 1px solid #1c2530;
+}
+
+.theme-store-cards .theme-pick,
+.theme-pick {
+  border-radius: 6px !important;
+}
+
+.cart-row img,
+.theme-pick img {
+  border-radius: 3px;
+}
+
+/* ---------- Hero ---------- */
+.theme-hero {
+  background:
+    radial-gradient(760px 420px at 78% 8%, #10233f 0%, transparent 72%),
+    #080a0d;
+  border-bottom: 1px solid #1c2530;
+}
+
+.theme-header-backdrop,
+.theme-glow,
+.theme-hero-video-glow {
+  display: none;
+}
+
+.theme-hero .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 56px;
+  padding: 76px 0 88px;
+}
+
+.theme-hero-intro {
+  align-items: flex-start;
+  text-align: left;
+  padding: 0;
+}
+
+.theme-hero-badge {
+  border-radius: 3px;
+  border: 1px solid #1f2d40;
+  background: #0b1119;
+  color: #a9b6c4;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+.theme-hero-text {
+  max-width: 500px;
+  margin: 20px 0 0 !important;
+  font-size: 15.5px;
+  line-height: 1.75;
+}
+
+.theme-hero-actions {
+  justify-content: flex-start;
+  margin-top: 28px;
+}
+
+.theme-hero-video {
+  margin: 0 !important;
+  padding-bottom: 0 !important;
+  max-width: none;
+  width: 100%;
+}
+
+.theme-hero-video-frame {
+  border-radius: 6px;
+  border: 1px solid #223044;
+  background: #0b0f14;
+  box-shadow: 0 30px 80px -30px #000000cc !important;
+}
+
+.theme-hero-video-frame::before {
+  display: none;
+}
+
+.theme-hero-video-stage {
+  border-radius: 0 !important;
+}
+
+/* ---- stacked hero on narrow screens ---- */
+@media (max-width: 979px) {
+  .theme-hero .wrap {
+    display: block;
+    padding: 48px 0 64px;
+  }
+  .theme-hero-intro {
+    align-items: center;
+    text-align: center;
+    padding: 0 0 36px;
+  }
+  .theme-hero-text {
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .theme-hero-actions {
+    justify-content: center;
+  }
+}
+
+/* ---------- Stats band ---------- */
+.theme-stats-band {
+  border-bottom: 1px solid #1c2530;
+  background: #0b0f14;
+  padding: 34px 0;
+}
+
+.theme-stats .number {
+  color: #fff;
+  font-size: 58px;
+}
+
+.theme-stats .number span {
+  color: #5c95f6;
+}
+
+.theme-stats .type {
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8b97a3;
+}
+
+/* ---------- Games strip ---------- */
+.theme-games {
+  background: #0b0f14;
+  border-block: 1px solid #1c2530;
+}
+
+/* ---------- Section spacing / dividers ---------- */
+.theme-sec {
+  padding-block: 0 96px;
+}
+
+.section-head {
+  margin-bottom: 28px;
+}
+
+.section-head p {
+  color: var(--muted);
+}
+
+.theme-loadout > p,
+.theme-quote blockquote,
+.theme-why-tile p {
+  color: var(--muted);
+}
+
+/* ---------- CTA band ---------- */
+.theme-cta {
+  border-top: 1px solid #1c2530;
+  border-bottom: 1px solid #1c2530;
+  min-height: 440px;
+}
+
+.theme-cta-shade {
+  background: linear-gradient(180deg, #080a0de6 0%, #080a0df5 100%) !important;
+}
+
+.theme-cta-inner h2 {
+  font-size: clamp(46px, 6.4vw, 88px) !important;
+  line-height: 0.95;
+}
+
+.theme-cta-chip {
+  border-radius: 3px;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.theme-cta-facts li {
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #a9b6c4;
+}
+
+.theme-pill {
+  border-radius: 3px;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* ---------- Page heads ---------- */
+.page-heading {
+  padding: 56px 0 36px;
+}
+
+.theme-store-head,
+.theme-status,
+.theme-reviews {
+  background: #080a0d;
+}
+
+.theme-store-head {
+  background:
+    radial-gradient(680px 300px at 50% 0%, #0e1d34 0%, transparent 72%),
+    #080a0d;
+  border-bottom: 1px solid #1c2530;
+}
+
+/* ---------- Reviews ---------- */
+.theme-reviews-summary > div + div {
+  border-left-color: #1c2530 !important;
+}
+
+.vrDxStars__fill,
+.theme-reviews-bar i {
+  color: #5c95f6;
+}
+
+.vrReview {
+  border-bottom-color: #1c2530 !important;
+}
+
+.vrReview__avatar img,
+.ipsUserPhoto img {
+  border-radius: 4px !important;
+}
+
+.dx-seg button,
+.dx-select select,
+.dx-btn,
+.vrPage .dx-card__head {
+  border-radius: 3px !important;
+}
+
+.dx-seg button {
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 12px;
+}
+
+.dx-seg button.is-active {
+  background: #5c95f6 !important;
+  color: #080a0d !important;
+  border-color: #5c95f6 !important;
+}
+
+.dx-btn {
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.vrReview__product {
+  border-radius: 3px !important;
+}
+
+/* ---------- Cart / checkout ---------- */
+.cart-layout {
+  padding-bottom: 80px;
+}
+
+.cart-row {
+  border-bottom-color: #1c2530;
+}
+
+.cart-qty {
+  border-radius: 3px;
+  border: 1px solid #1c2530;
+  background: #0a0e13;
+}
+
+.qty-btn {
+  color: #a9b6c4;
+}
+
+.order-line {
+  border-bottom-color: #1c2530 !important;
+}
+
+.order-summary h3 {
+  font-family: "Barlow Condensed", var(--font);
+  text-transform: uppercase;
+  font-size: 22px;
+  letter-spacing: 0.04em;
+}
+
+.ltc-panel,
+.ltc-box,
+.ltc-waiting,
+.ltc-facts li,
+.ltc-qr {
+  border-radius: 4px !important;
+}
+
+.ltc-box,
+.ltc-waiting,
+.ltc-facts li {
+  border-color: #1c2530 !important;
+  background: #0b0f14 !important;
+}
+
+.ltc-pill {
+  border-radius: 3px !important;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.ltc-head h2,
+.ltc-success h2 {
+  font-family: "Barlow Condensed", var(--font);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.ltc-value,
+.ltc-address {
+  font-family: "Geist Mono", ui-monospace, monospace;
+}
+
+.ltc-value {
+  color: #7aa9fb;
+}
+
+.preview-note {
+  color: #7c8894;
+}
+
+/* ---------- Footer ---------- */
+.theme-foot {
+  background: #06080a !important;
+  border-top: 1px solid #1c2530;
+  padding-top: 72px;
+}
+
+.theme-foot-glow,
+.theme-foot-wm {
+  display: none !important;
+}
+
+.theme-foot-brand p {
+  color: #8b97a3;
+}
+
+.theme-foot-trust li {
+  border-radius: 3px !important;
+  background: #0e1217 !important;
+  border: 1px solid #1c2530 !important;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.theme-foot-col p {
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 11px !important;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #5c95f6 !important;
+}
+
+.theme-foot-col a {
+  font-size: 14px;
+  color: #c8d2dc;
+}
+
+.theme-foot-col a:hover {
+  color: #fff;
+}
+
+.theme-foot-pay > p {
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #7c8894;
+}
+
+.ltc-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 18px 8px 9px;
+  border: 1px solid #1c2530;
+  border-radius: 6px;
+  background: #0e1217;
+}
+
+.ltc-chip img {
+  width: 34px;
+  height: 34px;
+  border-radius: 0;
+  box-shadow: none !important;
+}
+
+.ltc-chip span {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+  text-align: left;
+}
+
+.ltc-chip b {
+  font-family: "Barlow Condensed", var(--font);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.ltc-chip small {
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8b97a3;
+  margin-top: 2px;
+}
+
+.theme-foot-bar {
+  background: #080a0d;
+  border-top: 1px solid #1c2530;
+}
+
+.theme-foot-pill {
+  border-radius: 3px !important;
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.theme-foot-status {
+  font-family: "Geist Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ---------- Status / blogs ---------- */
+.theme-status-tabs button,
+.theme-status-go,
+.copy-label {
+  border-radius: 3px !important;
+  font-family: "Geist Mono", ui-monospace, monospace;
+}
+
+.dc-blog-hub__kicker,
+.dc-blog-hub__badge,
+.dc-blog-hub__tag,
+.dc-blog-hub__chip {
+  border-radius: 3px !important;
+  font-family: "Geist Mono", ui-monospace, monospace;
+}
+
+.dc-blog-hub a.dc-blog-hub__card h3 {
+  letter-spacing: 0 !important;
+}
+
+/* ---------- Product detail ---------- */
+.theme-fb-card,
+.theme-fb-top,
+.product-hero-copy h1,
+.landing-head h1 {
+  border-radius: 6px;
+}
+
+.product-page .btn,
+.plan-buy {
+  border-radius: 3px;
+}
+
+.showcase-shot,
+.product-hero-media img,
+.product-hero-theater {
+  border-radius: 6px !important;
+}
+
+.plan-grid {
+  gap: 12px;
+}
+
+.theme-fb-beam {
+  display: none !important;
+}

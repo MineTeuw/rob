@@ -1,0 +1,289 @@
+/* Litecoin checkout page. Builds on the shared cart / panel classes. */
+
+.ltc-panel {
+  padding: 30px;
+}
+
+.ltc-head h2 {
+  margin: 14px 0 8px;
+  font-size: 30px;
+  font-weight: 500;
+  letter-spacing: -1px;
+  line-height: 1.15;
+}
+
+.ltc-head p {
+  max-width: 560px;
+  margin: 0 0 22px;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.ltc-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border: 1px solid #5c95f655;
+  border-radius: 999px;
+  background: #5c95f614;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #cfe1ff;
+}
+
+.ltc-pill i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #5c95f6;
+  box-shadow: 0 0 0 4px #5c95f633;
+}
+
+.ltc-box {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 14px;
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #15151e;
+}
+
+.ltc-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #8e8e9a;
+}
+
+.ltc-value-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ltc-value {
+  font-size: 32px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.8px;
+  line-height: 1.1;
+  color: #fff;
+}
+
+.ltc-address {
+  min-width: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: #dbe7ff;
+  overflow-wrap: anywhere;
+}
+
+.ltc-copy {
+  flex-shrink: 0;
+  height: 40px;
+  padding: 0 16px;
+  font-size: 13.5px;
+}
+
+.ltc-sub {
+  font-size: 12.5px;
+  color: #8e8e9a;
+}
+
+.ltc-pay-grid {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  margin: 22px 0;
+}
+
+.ltc-qr {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+}
+
+.ltc-qr img {
+  display: block;
+  width: 220px;
+  height: 220px;
+  padding: 8px;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.ltc-qr span {
+  font-size: 12px;
+  color: #8e8e9a;
+}
+
+.ltc-steps {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding-left: 20px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #c9c9d4;
+}
+
+.ltc-steps li::marker {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.ltc-waiting {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 6px;
+  padding: 16px 20px;
+  border: 1px solid #5c95f640;
+  border-radius: 16px;
+  background: linear-gradient(120deg, #5c95f614, #15151e 70%);
+}
+
+.ltc-waiting strong {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.ltc-waiting p {
+  margin: 2px 0 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.ltc-spinner {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #ffffff26;
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: ltc-spin 0.9s linear infinite;
+}
+
+@keyframes ltc-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ltc-success {
+  display: grid;
+  justify-items: start;
+  gap: 6px;
+}
+
+.ltc-success-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 8px;
+  border: 1px solid #94bcff66;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #7aa6f8, #4d95ff);
+  box-shadow: 0 10px 28px #5c95f63d;
+  color: #fff;
+}
+
+.ltc-success-icon .icon {
+  width: 24px;
+  height: 24px;
+}
+
+.ltc-success h2 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 500;
+  letter-spacing: -1px;
+  line-height: 1.15;
+}
+
+.ltc-success > p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.ltc-download {
+  margin: 16px 0 8px;
+}
+
+.ltc-raw {
+  margin: 0 0 8px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #8e8e9a;
+  overflow-wrap: anywhere;
+}
+
+.ltc-raw a {
+  color: #8bb9fa;
+  text-decoration: underline;
+}
+
+.ltc-facts {
+  display: grid;
+  gap: 8px;
+  width: 100%;
+  margin: 14px 0 0;
+  padding: 16px 20px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #15151e;
+  list-style: none;
+}
+
+.ltc-facts li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13.5px;
+}
+
+.ltc-facts span {
+  color: #8e8e9a;
+}
+
+.ltc-facts strong {
+  font-variant-numeric: tabular-nums;
+  color: #fff;
+}
+
+@media (max-width: 720px) {
+  .ltc-panel {
+    padding: 22px 18px;
+  }
+
+  .ltc-value {
+    font-size: 26px;
+  }
+
+  .ltc-pay-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .ltc-success h2,
+  .ltc-head h2 {
+    font-size: 25px;
+  }
+}

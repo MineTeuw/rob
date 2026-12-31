@@ -1,0 +1,15 @@
+@import "./base.css";
+@import "./theme.css";
+@import "./restyle.css";
+
+/* Smooth scrolling for anchor links (product "Purchase now" -> #buy). */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

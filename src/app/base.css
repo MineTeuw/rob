@@ -1,0 +1,326 @@
+/* ------------------------------------------------------------------
+   Base layer for the recreation.
+   The reference site renders its markup on top of the Invision framework
+   reset; these rules provide the same neutral starting point.
+------------------------------------------------------------------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  position: relative;
+  -webkit-text-size-adjust: 100%;
+  line-height: 1.15;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #0e0e14;
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+figure,
+blockquote,
+dl,
+dd {
+  margin: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+svg,
+video,
+canvas {
+  display: block;
+  max-width: 100%;
+}
+
+img,
+video {
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+:focus-visible {
+  outline: 2px solid #5c95f6;
+  outline-offset: 2px;
+}
+
+::selection {
+  background: #5c95f6;
+  color: #fff;
+}
+
+/* Layout shell used by the Invision theme: the page body is the scroll surface. */
+#ipsLayout_mainArea {
+  min-height: 1px;
+}
+
+.ipsClearfix::after {
+  display: block;
+  clear: both;
+  height: 0;
+  visibility: hidden;
+  font-size: 0;
+  content: " ";
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Header shell */
+.theme-header {
+  position: relative;
+  z-index: 70;
+}
+
+.theme-header .nav .brand img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+/* Skip link */
+a.skip {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 200;
+  padding: 10px 16px;
+  border-radius: 0 0 8px 0;
+  background: #5c95f6;
+  color: #fff;
+  font-size: 14px;
+}
+a.skip:focus {
+  left: 0;
+}
+
+/* Status tone colours (declared inline in the reference <head>). */
+.tone-st-undetected { --tone: #1ceb4e; }
+.tone-st-testing { --tone: #e89b4b; }
+.tone-st-maintenance { --tone: #7fb2e0; }
+.tone-st-down { --tone: #e8563d; }
+.tone-st-development { --tone: #a7d0ff; }
+.tone-st-planned { --tone: #9a9689; }
+
+/* Font Awesome 4.7 (star glyphs used by the review widgets). */
+@font-face {
+  font-family: "FontAwesome";
+  src: url("/fonts/fontawesome-webfont.woff2?v=4.7.0") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+.fa {
+  display: inline-block;
+  font: normal normal normal 14px/1 FontAwesome;
+  font-size: inherit;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+}
+.fa-star::before {
+  content: "\f005";
+}
+
+/* Review embed widget (product pages). */
+.vrStars {
+  display: inline-flex;
+  gap: 2px;
+}
+.vrStars .fa {
+  font-size: 13px;
+  color: #ffffff40;
+}
+.vrStars .fa.is-on {
+  color: #5c95f6;
+}
+.vrStars--big .fa {
+  font-size: 19px;
+}
+.vrStars--sm .fa {
+  font-size: 11px;
+}
+.vrEmbed {
+  display: grid;
+  gap: 12px;
+}
+.vrEmbed__item {
+  padding: 16px 18px;
+  border: 1px solid #ffffff14;
+  border-radius: 10px;
+  background: #15151e;
+}
+.vrEmbed__head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.vrEmbed__product {
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+}
+.vrEmbed__text {
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #f6f6f9;
+}
+.vrEmbed__foot {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 12.5px;
+  color: #a3a3b0;
+}
+.vrEmbed__avatar img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
+.vrEmbed__who {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.vrEmbed__author {
+  font-weight: 600;
+  color: #fff;
+}
+.vrEmbed__verified {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #5c95f6;
+  font-size: 11px;
+  font-weight: 600;
+}
+.vrEmbed__verified .icon {
+  width: 12px;
+  height: 12px;
+}
+.vrEmbed__date {
+  margin-left: auto;
+  color: #8e8e9a;
+}
+
+/* Raw inline SVG icon holders (feature cards, info tiles). */
+.raw-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.raw-icon > svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Base rule from the IPS framework that the theme CSS builds on: the
+   announcement dismiss control floats at the end of the bar. */
+.ipsApp .cAnnouncements .cAnnouncementPageTop [data-role="dismissAnnouncement"] {
+  position: absolute;
+  top: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+.ipsApp .cAnnouncements .cAnnouncementPageTop [data-role="dismissAnnouncement"]::before {
+  display: block;
+}
+
+/* ROB RUN is the only supported game, so its wordmark is shown larger and
+   centred in the logo strip. */
+.theme-games-list li:only-child img {
+  height: 64px;
+  max-width: 320px;
+}
+@media (max-width: 760px) {
+  .theme-games-list li:only-child img {
+    height: 46px;
+  }
+}
+
+/* The longer robruncheats.xyz wordmark needs ~16px less nav padding so that
+   Store / Status / Reviews / Support all fit on one row at 980-1100px. */
+@media (min-width: 980px) {
+  .theme-header .nav .navlinks > a,
+  .theme-header .nav .navlinks > .theme-nav-menu > a {
+    padding-inline: 11px;
+  }
+}
