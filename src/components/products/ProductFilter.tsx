@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { ProductCard } from "@/components/ProductCard";
+import { ComingSoonCard, ProductCard } from "@/components/ProductCard";
 import { productMeta, productOrder, type ProductSlug } from "@/lib/products";
 
 type FilterKey = "all" | "rob-run";
@@ -50,6 +50,7 @@ export default function ProductFilter() {
         {visible.map((slug, i) => (
           <ProductCard key={slug} slug={slug as ProductSlug} index={productOrder.indexOf(slug)} priority={i < 3} />
         ))}
+        {active === "all" && <ComingSoonCard />}
       </div>
     </>
   );

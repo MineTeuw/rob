@@ -50,3 +50,21 @@ export function ProductCard({
     </Link>
   );
 }
+
+/** Info-only card for upcoming products. It is not a link and cannot be clicked. */
+export function ComingSoonCard() {
+  return (
+    <article className="theme-pick theme-pick-soon" aria-label="More products coming soon">
+      <div className="theme-pick-art" aria-hidden="true">
+        <span className="theme-pick-soon-mark">...</span>
+      </div>
+      <div className="theme-pick-body">
+        <span className="theme-pill is-status is-soon">Coming soon</span>
+        <h3>More soon...</h3>
+        <p className="theme-pick-soon-text">
+          New products are in the works. Check back later for updates.
+        </p>
+      </div>
+    </article>
+  );
+}

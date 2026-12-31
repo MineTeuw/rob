@@ -411,7 +411,7 @@ h3 {
   color: #a9b6c4;
   font-family: "Geist Mono", ui-monospace, monospace;
   font-size: 11px;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   margin-bottom: 22px;
 }
@@ -856,4 +856,60 @@ h3 {
 
 .theme-fb-beam {
   display: none !important;
+}
+
+/* ---------- "More soon..." info card (not clickable) ---------- */
+.theme-pick.theme-pick-soon {
+  cursor: default;
+}
+
+.theme-pick.theme-pick-soon:hover {
+  transform: none;
+  border-color: #1c2530 !important;
+}
+
+.theme-pick-soon .theme-pick-art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    repeating-linear-gradient(135deg, #0c1117 0 12px, #0e141b 12px 24px);
+}
+
+.theme-pick-soon .theme-pick-art img {
+  display: none;
+}
+
+.theme-pick-soon-mark {
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+  font-size: clamp(96px, 12vw, 150px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  color: #22344c;
+  transform: translateY(-18%);
+  user-select: none;
+}
+
+.theme-pick-soon .theme-pick-art:after {
+  background: linear-gradient(180deg, #0e121700 30%, #0e1217d9 62%, #0e1217 80%);
+}
+
+.theme-pick-soon .theme-pick-body {
+  padding-bottom: 26px;
+}
+
+.theme-pill.is-soon {
+  background: #0e1a2c;
+  border: 1px solid #1e3350;
+  color: #7aa9fb;
+  padding: 5px 9px;
+}
+
+.theme-pick-soon-text {
+  margin: 0;
+  color: var(--muted, #8d9aab);
+  font-size: 14px;
+  line-height: 1.5;
+  max-width: 30ch;
 }
