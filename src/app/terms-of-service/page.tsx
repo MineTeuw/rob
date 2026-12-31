@@ -3,7 +3,7 @@ import Link from "next/link";
 import s from "./terms.module.css";
 
 export const metadata: Metadata = {
-  title: { absolute: "Terms of Service & Refund Policy | RobRunCheats - robruncheats.xyz" },
+  title: { absolute: "Terms of Service & Refund Policy | RobRunCheats - robruncheats.top" },
   description:
     "Read the RobRunCheats Terms of Service, including our refund policy, product usage, software licensing, purchases, downtime compensation and support policies.",
 };

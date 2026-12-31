@@ -316,7 +316,7 @@ a.skip:focus {
   }
 }
 
-/* The longer robruncheats.xyz wordmark needs ~16px less nav padding so that
+/* The longer robruncheats.top wordmark needs ~16px less nav padding so that
    Store / Status / Reviews / Support all fit on one row at 980-1100px. */
 @media (min-width: 980px) {
   .theme-header .nav .navlinks > a,

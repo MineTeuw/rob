@@ -4,7 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { CartProvider } from "@/components/CartProvider";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://robruncheats.xyz";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://robruncheats.top";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
   description:
     "RobRunCheats - Your trusted source for a reliable ROB RUN external cheat with aimbot, ESP, visuals and more, at a fair price with instant delivery.",
   keywords:
-    "rob run cheats, rob run hacks, rob run cheat, rob run hack, robruncheats, robruncheats.xyz, robrun cheats",
-  applicationName: "robruncheats.xyz",
+    "rob run cheats, rob run hacks, rob run cheat, rob run hack, robruncheats, robruncheats.top, robrun cheats",
+  applicationName: "robruncheats.top",
   openGraph: {
     type: "website",
     locale: "en_US",
-    siteName: "robruncheats.xyz",
+    siteName: "robruncheats.top",
     title: "RobRunCheats - Dominate ROB RUN with our Undetected Cheat",
     description:
       "RobRunCheats - Your trusted source for a reliable ROB RUN external cheat with aimbot, ESP, visuals and more, at a fair price with instant delivery.",

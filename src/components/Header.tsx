@@ -22,11 +22,11 @@ const extraNav: NavEntry[] = [
 
 function Brand() {
   return (
-    <Link className="brand" href="/" aria-label="robruncheats.xyz">
+    <Link className="brand" href="/" aria-label="robruncheats.top">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/images/logo.png" alt="robruncheats.xyz Logo" width={34} height={34} />
+      <img src="/images/logo.png" alt="robruncheats.top Logo" width={34} height={34} />
       <span>
-        robruncheats<span className="t-gradient">.xyz</span>
+        robruncheats<span className="t-gradient">.top</span>
       </span>
     </Link>
   );

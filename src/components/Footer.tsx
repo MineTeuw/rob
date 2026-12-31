@@ -11,16 +11,16 @@ export default function Footer() {
     <footer className="theme-foot">
       <div className="theme-foot-glow" aria-hidden="true" />
       <span className="theme-foot-wm" aria-hidden="true">
-        robruncheats.xyz
+        robruncheats.top
       </span>
       <div className="wrap theme-foot-body">
         <div className="theme-foot-top">
           <div className="theme-foot-brand">
-            <Link className="brand" href="/" aria-label="robruncheats.xyz">
+            <Link className="brand" href="/" aria-label="robruncheats.top">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/images/logo.png" alt="robruncheats.xyz Logo" width={34} height={34} />
+              <img src="/images/logo.png" alt="robruncheats.top Logo" width={34} height={34} />
               <span>
-                robruncheats<span className="t-gradient">.xyz</span>
+                robruncheats<span className="t-gradient">.top</span>
               </span>
             </Link>
             <p>
@@ -112,7 +112,7 @@ export default function Footer() {
               <i />
               All systems operational
             </Link>
-            <span>© 2026 robruncheats.xyz</span>
+            <span>© 2026 robruncheats.top</span>
             <Link className="theme-foot-rating" href="/reviews">
               <Icon name="star" /> {siteReviewSummary.average} &middot; {siteReviewSummary.total} verified reviews
             </Link>

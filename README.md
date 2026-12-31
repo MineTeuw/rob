@@ -1,8 +1,8 @@
-# RobRunCheats — robruncheats.xyz
+# RobRunCheats — robruncheats.top
 
 A **ROB RUN only** cheat store, rebuilt as an independent **Next.js 15 (App Router)**, **React 19** and **TypeScript** website.
 
-The design, layout, typography, animations and front-end interactions are a close 1:1 recreation of the public Disconnect Cheats store theme, renamed to **robruncheats.xyz** and reduced to the **ROB RUN External** product. All other games (Rust, WARDOGS, Fortnite, HWID spoofer) were removed: their product pages, status entries, reviews, quotes, guides, menu/footer links, images and redirects are gone.
+The design, layout, typography, animations and front-end interactions are a close 1:1 recreation of the public Disconnect Cheats store theme, renamed to **robruncheats.top** and reduced to the **ROB RUN External** product. All other games (Rust, WARDOGS, Fortnite, HWID spoofer) were removed: their product pages, status entries, reviews, quotes, guides, menu/footer links, images and redirects are gone.
 
 ![Home page](docs/screenshot-home.png)
 
@@ -58,7 +58,7 @@ Copy `.env.example` to `.env.local` and set what you need. All are optional.
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | `https://robruncheats.xyz` | Canonical site URL used for metadata |
+| `NEXT_PUBLIC_SITE_URL` | `https://robruncheats.top` | Canonical site URL used for metadata |
 | `NEXT_PUBLIC_API_BASE_URL` | — | Reserved for your own backend when you connect accounts or checkout |
 
 ## Project structure
@@ -91,7 +91,7 @@ Other data files were filtered to ROB RUN only:
 - `src/data/status.ts` — 1 status product, 2 ROB RUN updates.
 - `src/data/siteReviews.ts` — 38 ROB RUN reviews, 5 ROB RUN product options, summary figures scaled to the ROB RUN total (343 reviews, 4.8 average, 93% recommend).
 - `src/data/reviews.ts` — 4 ROB RUN home quotes.
-- `src/data/blogs.ts` — 33 ROB RUN guides (hrefs point to `https://robruncheats.xyz/blogs/...`).
+- `src/data/blogs.ts` — 33 ROB RUN guides (hrefs point to `https://robruncheats.top/blogs/...`).
 
 ## Assets and attribution
 
